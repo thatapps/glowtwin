@@ -1,178 +1,177 @@
 { 
-  "version": "1.40",
+  "version": "1.41",
   "messages": {
   "en": [
     "<b>What's New</b>",
-    "<ul><li>Major Bugs Fixed</li><li>Followers And Intetactions Sync Issue Fixed</li><li>Follow/UnFollow Fixed</li><li>Stories Issue Fixed</li><li>Added New Mutual Friends, No Longer Mutual, Recently Followed By You, Refollowed You</li><li>Rate Us 5 Stars If You Like The App</li></ul>"
+    "<ul><li>Major Bugs Fixed</li><li>Keep or delete account history when logging out.</li><li>Improved account switching and login safety.</li><li>Followers And Interactions Sync Issue Fixed</li><li>Follow/UnFollow Fixed</li><li>Stories Issue Fixed</li><li>Added New Mutual Friends, No Longer Mutual, Recently Followed By You, Refollowed You</li><li>Rate Us 5 Stars If You Like The App</li></ul>"
   ],
   "de": [
-    "<b>Was ist neu</b>",
-    "<ul><li>Wichtige Fehler behoben</li><li>Synchronisierungsproblem bei Followern und Interaktionen behoben</li><li>Folgen/Entfolgen behoben</li><li>Problem mit Stories behoben</li><li>Neu hinzugefügt: Gemeinsame Freunde, Nicht mehr gemeinsam, Kürzlich von dir gefolgt, Folgt dir wieder</li><li>Bewerte uns mit 5 Sternen, wenn dir die App gefällt</li></ul>"
+    "<b>Neuigkeiten</b>",
+    "<ul><li>Schwerwiegende Fehler behoben</li><li>Kontoverlauf beim Abmelden behalten oder löschen.</li><li>Kontowechsel und Anmeldesicherheit verbessert.</li><li>Synchronisierungsproblem bei Followern und Interaktionen behoben</li><li>Folgen/Entfolgen behoben</li><li>Problem mit Stories behoben</li><li>Neu hinzugefügt: Gemeinsame Freunde, Nicht mehr gemeinsam, Kürzlich von dir gefolgt, Folgt dir wieder</li><li>Bewerte uns mit 5 Sternen, wenn dir die App gefällt</li></ul>"
   ],
   "hi": [
     "<b>नया क्या है</b>",
-    "<ul><li>प्रमुख बग्स ठीक किए गए</li><li>फ़ॉलोअर्स और इंटरैक्शन सिंक समस्या ठीक की गई</li><li>फ़ॉलो/अनफ़ॉलो ठीक किया गया</li><li>स्टोरीज़ की समस्या ठीक की गई</li><li>नया जोड़ा गया: म्यूचुअल फ्रेंड्स, अब म्यूचुअल नहीं, आपने हाल ही में फ़ॉलो किया, आपको फिर से फ़ॉलो किया</li><li>यदि आपको ऐप पसंद है तो हमें 5 स्टार दें</li></ul>"
+    "<ul><li>प्रमुख बग्स ठीक किए गए</li><li>लॉग आउट करते समय अकाउंट हिस्ट्री रखें या हटाएं।</li><li>अकाउंट स्विचिंग और लॉगिन सुरक्षा में सुधार किया गया।</li><li>फ़ॉलोअर्स और इंटरैक्शन सिंक समस्या ठीक की गई</li><li>फ़ॉलो/अनफ़ॉलो ठीक किया गया</li><li>स्टोरीज़ की समस्या ठीक की गई</li><li>नए आपसी मित्र (म्यूचुअल फ्रेंड्स), अब आपसी नहीं, आपके द्वारा हाल ही में फ़ॉलो किए गए, आपको फिर से फ़ॉलो किया जोड़ा गया</li><li>यदि आपको ऐप पसंद है तो हमें 5 स्टार रेट करें</li></ul>"
   ],
   "be": [
     "<b>Што новага</b>",
-    "<ul><li>Выпраўлены сур'ёзныя памылкі</li><li>Выпраўлена праблема сінхранізацыі падпісчыкаў і ўзаемадзеянняў</li><li>Выпраўлена падпіска/адпіска</li><li>Выпраўлена праблема з гісторыямі</li><li>Дададзена: Новыя агульныя сябры, Больш не ўзаемныя, Нядаўна падпісаныя вамі, Зноў падпісаліся на вас</li><li>Ацаніце нас на 5 зорак, калі вам падабаецца праграма</li></ul>"
+    "<ul><li>Выпраўлены сур'ёзныя памылкі</li><li>Захоўвайце або выдаляйце гісторыю ўліковага запісу пры выхадзе.</li><li>Палепшана пераключэнне ўліковых запісаў і бяспека ўваходу.</li><li>Выпраўлена праблема сінхранізацыі падпісчыкаў і ўзаемадзеянняў</li><li>Выпраўлена падпіска/адпіска</li><li>Выпраўлена праблема з гісторыямі</li><li>Дададзена: Новыя агульныя сябры, Больш не агульныя, Нядаўна падпісаныя вамі, Зноў падпісаліся на вас</li><li>Ацаніце нас на 5 зорак, калі вам падабаецца праграма</li></ul>"
   ],
   "fi": [
     "<b>Mitä uutta</b>",
-    "<ul><li>Merkittäviä bugeja korjattu</li><li>Seuraajien ja vuorovaikutusten synkronointiongelma korjattu</li><li>Seuraaminen/seuraamisen lopettaminen korjattu</li><li>Tarinoiden ongelma korjattu</li><li>Lisätty: Uudet yhteiset ystävät, Ei enää yhteinen, Viimeksi seuraamasi, Alkoi seurata sinua uudelleen</li><li>Arvioi meidät 5 tähdellä, jos pidät sovelluksesta</li></ul>"
+    "<ul><li>Merkittäviä virheitä korjattu</li><li>Säilytä tai poista tilihistoria uloskirjautumisen yhteydessä.</li><li>Parannettu tilin vaihtoa ja kirjautumisturvallisuutta.</li><li>Seuraajien ja vuorovaikutusten synkronointiongelma korjattu</li><li>Seuraaminen/seuraamisen lopettaminen korjattu</li><li>Tarinoiden ongelma korjattu</li><li>Lisätty: Uudet yhteiset ystävät, Ei enää yhteinen, Äskettäin seuraamasi, Seurasi sinua uudelleen</li><li>Arvostele meidät 5 tähdellä, jos pidät sovelluksesta</li></ul>"
   ],
   "ru": [
     "<b>Что нового</b>",
-    "<ul><li>Исправлены критические ошибки</li><li>Исправлена проблема синхронизации подписчиков и взаимодействий</li><li>Исправлена подписка/отписка</li><li>Исправлена проблема с историями</li><li>Добавлено: Новые общие друзья, Больше не взаимные, Недавние ваши подписки, Снова подписались на вас</li><li>Оцените нас на 5 звезд, если вам нравится приложение</li></ul>"
+    "<ul><li>Исправлены критические ошибки</li><li>Сохраняйте или удаляйте историю аккаунта при выходе из системы.</li><li>Улучшено переключение аккаунтов и безопасность входа.</li><li>Исправлена проблема синхронизации подписчиков и взаимодействий</li><li>Исправлена работа подписки и отписки</li><li>Исправлена проблема с историями</li><li>Добавлено: Новые общие друзья, Больше не общие, Недавно подписаны вами, Снова подписались на вас</li><li>Оцените нас на 5 звезд, если вам нравится приложение</li></ul>"
   ],
   "pt": [
     "<b>Novidades</b>",
-    "<ul><li>Principais bugs corrigidos</li><li>Problema de sincronização de seguidores e interações corrigido</li><li>Seguir/Deixar de seguir corrigido</li><li>Problema nos Stories corrigido</li><li>Adicionado: Novos amigos em comum, Não são mais mútuos, Seguidos recentemente por você, Voltou a seguir você</li><li>Avalie-nos com 5 estrelas se você gosta do aplicativo</li></ul>"
+    "<ul><li>Principais bugs corrigidos</li><li>Mantenha ou exclua o histórico da conta ao sair.</li><li>Alternância de contas e segurança de login aprimoradas.</li><li>Problema de sincronização de seguidores e interações corrigido</li><li>Seguir/Deixar de seguir corrigido</li><li>Problema nos Stories corrigido</li><li>Adicionado: Novos amigos em comum, Não são mais em comum, Seguido recentemente por você, Voltou a seguir você</li><li>Avalie-nos com 5 estrelas se você gosta do aplicativo</li></ul>"
   ],
   "bg": [
     "<b>Какво ново</b>",
-    "<ul><li>Отстранени са сериозни грешки</li><li>Отстранен е проблемът със синхронизирането на последователи и взаимодействия</li><li>Поправено е последване/спиране на последването</li><li>Отстранен е проблем с историите</li><li>Добавено: Нови общи приятели, Вече не са взаимни, Наскоро последвани от вас, Последваха ви отново</li><li>Оценете ни с 5 звезди, ако приложението ви харесва</li></ul>"
+    "<ul><li>Отстранени са основни грешки</li><li>Запазете или изтрийте историята на акаунта при излизане.</li><li>Подобрено превключване на акаунти и сигурност при влизане.</li><li>Отстранен е проблемът със синхронизирането на последователи и взаимодействия</li><li>Поправено следване/спиране на следването</li><li>Отстранен е проблемът с историите</li><li>Добавени са: Нови общи приятели, Вече не са общи, Наскоро последвани от вас, Последваха ви отново</li><li>Оценете ни с 5 звезди, ако приложението ви харесва</li></ul>"
   ],
   "fil": [
     "<b>Ano ang Bago</b>",
-    "<ul><li>Inayos ang mga Pangunahing Bug</li><li>Inayos ang Isyu sa Pag-sync ng Followers at Interaction</li><li>Inayos ang Follow/Unfollow</li><li>Inayos ang Isyu sa Stories</li><li>Idinagdag: Bagong Mutual Friends, Hindi Na Mutual, Kamakailan Mong Finollow, Nag-refollow Sa Iyo</li><li>I-rate Kami ng 5 Bituin Kung Nagustuhan Mo ang App</li></ul>"
+    "<ul><li>Inayos ang mga Pangunahing Bug</li><li>Panatilihin o burahin ang kasaysayan ng account kapag nagla-log out.</li><li>Pinahusay na pagpapalit ng account at kaligtasan sa pag-login.</li><li>Inayos ang Isyu sa Pag-sync ng Mga Follower at Interaksyon</li><li>Inayos ang Follow/UnFollow</li><li>Inayos ang Isyu sa Stories</li><li>Idinagdag ang Mga Bagong Mutual Friend, Hindi Na Mutual, Kamakailan Mong Ni-follow, Muling Nag-follow sa Iyo</li><li>I-rate Kami ng 5 Star Kung Nagustuhan Mo ang App</li></ul>"
   ],
   "lt": [
     "<b>Kas naujo</b>",
-    "<ul><li>Ištaisytos pagrindinės klaidos</li><li>Ištaisyta sekėjų ir sąveikų sinchronizavimo problema</li><li>Ištaisytas sekimas / sekimo atšaukimas</li><li>Ištaisyta istorijų problema</li><li>Pridėta: Nauji bendri draugai, Nebėra abipusiai, Jūsų neseniai pradėti sekti, Vėl pradėjo jus sekti</li><li>Įvertinkite mus 5 žvaigždutėmis, jei jums patinka programėlė</li></ul>"
+    "<ul><li>Ištaisytos pagrindinės klaidos</li><li>Atsijungdami išsaugokite arba ištrinkite paskyros istoriją.</li><li>Patobulintas paskyrų perjungimas ir prisijungimo sauga.</li><li>Ištaisyta sekėjų ir sąveikų sinchronizavimo problema</li><li>Ištaisytas sekimas / sekimo nutraukimas</li><li>Ištaisyta istorijų problema</li><li>Pridėta: Nauji bendri draugai, Nebėra bendri, Jūsų neseniai pradėti sekti, Vėl pradėjo jus sekti</li><li>Įvertinkite mus 5 žvaigždutėmis, jei jums patinka programėlė</li></ul>"
   ],
   "hr": [
     "<b>Što je novo</b>",
-    "<ul><li>Ispravljene veće pogreške</li><li>Riješen problem sinkronizacije pratitelja i interakcija</li><li>Popravljeno praćenje/prestanak praćenja</li><li>Riješen problem s pričama</li><li>Dodano: Novi zajednički prijatelji, Više nisu uzajamni, Nedavno ste zapratili, Ponovno vas prati</li><li>Ocijenite nas s 5 zvjezdica ako vam se aplikacija sviđa</li></ul>"
+    "<ul><li>Ispravljene veće pogreške</li><li>Zadržite ili izbrišite povijest računa prilikom odjave.</li><li>Poboljšano prebacivanje računa i sigurnost prijave.</li><li>Ispravljen problem sinkronizacije pratitelja i interakcija</li><li>Ispravljeno praćenje/prestanak praćenja</li><li>Ispravljen problem s pričama</li><li>Dodano: Novi zajednički prijatelji, Više nisu zajednički, Nedavno ste zapratili, Ponovno vas prate</li><li>Ocijenite nas s 5 zvjezdica ako vam se sviđa aplikacija</li></ul>"
   ],
   "fr": [
     "<b>Nouveautés</b>",
-    "<ul><li>Correction de bugs majeurs</li><li>Problème de synchronisation des abonnés et interactions résolu</li><li>Abonnement/Désabonnement corrigé</li><li>Problème avec les stories résolu</li><li>Ajouté : Nouveaux amis en commun, Plus mutuels, Récemment suivis par vous, Vous suit de nouveau</li><li>Notez-nous 5 étoiles si vous aimez l'application</li></ul>"
+    "<ul><li>Correction de bugs majeurs</li><li>Conservez ou supprimez l'historique du compte lors de la déconnexion.</li><li>Amélioration du changement de compte et de la sécurité de connexion.</li><li>Correction du problème de synchronisation des abonnés et des interactions</li><li>Correction de la fonction Suivre/Ne plus suivre</li><li>Correction du problème des Stories</li><li>Ajout de : Nouveaux amis en commun, Plus en commun, Suivis récemment par vous, Vous suit à nouveau</li><li>Notez-nous 5 étoiles si vous aimez l'application</li></ul>"
   ],
   "hu": [
     "<b>Újdonságok</b>",
-    "<ul><li>Jelentős hibák javítva</li><li>Követők és interakciók szinkronizálási hibája javítva</li><li>Követés/követés leállítása javítva</li><li>Történetek hibája javítva</li><li>Hozzáadva: Új közös barátok, Már nem kölcsönös, Általad nemrég követett, Újra követ téged</li><li>Értékelj minket 5 csillaggal, ha tetszik az alkalmazás</li></ul>"
+    "<ul><li>Jelentős hibák javítva</li><li>Fiókelőzmények megtartása vagy törlése kijelentkezéskor.</li><li>Továbbfejlesztett fiókváltás és bejelentkezési biztonság.</li><li>A követők és interakciók szinkronizálási hibája javítva</li><li>Követés/követés leállítása javítva</li><li>Történetek hibája javítva</li><li>Új funkciók: Új közös ismerősök, Már nem közös, Általad nemrég követett, Újra követ téged</li><li>Értékelj minket 5 csillaggal, ha tetszik az alkalmazás</li></ul>"
   ],
   "uk": [
     "<b>Що нового</b>",
-    "<ul><li>Виправлено критичні помилки</li><li>Виправлено проблему синхронізації підписників та взаємодій</li><li>Виправлено підписку/відписку</li><li>Виправлено проблему з історіями</li><li>Додано: Нові спільні друзі, Більше не взаємні, Нещодавно ви підписалися, Знову підписалися на вас</li><li>Оцініть нас на 5 зірок, якщо вам подобається додаток</li></ul>"
+    "<ul><li>Виправлено основні помилки</li><li>Зберігайте або видаляйте історію облікового запису під час виходу.</li><li>Покращено перемикання облікових записів і безпеку входу.</li><li>Виправлено проблему синхронізації підписників і взаємодій</li><li>Виправлено підписку/відписку</li><li>Виправлено проблему з історіями</li><li>Додано: Нові спільні друзі, Більше не спільні, Нещодавно підписані вами, Знову підписалися на вас</li><li>Оцініть нас на 5 зірок, якщо вам подобається додаток</li></ul>"
   ],
   "sk": [
     "<b>Čo je nové</b>",
-    "<ul><li>Opravené závažné chyby</li><li>Opravený problém so synchronizáciou sledovateľov a interakcií</li><li>Opravené sledovanie/zrušenie sledovania</li><li>Opravený problém s príbehmi</li><li>Pridané: Noví spoloční priatelia, Už nie sú vzájomní, Nedávno ste začali sledovať, Znova vás sleduje</li><li>Ohodnoťte nás 5 hviezdičkami, ak sa vám aplikácia páči</li></ul>"
+    "<ul><li>Opravené závažné chyby</li><li>Ponechajte alebo odstráňte históriu účtu pri odhlásení.</li><li>Vylepšené prepínanie účtov a bezpečnosť prihlásenia.</li><li>Opravený problém so synchronizáciou sledovateľov a interakcií</li><li>Opravené sledovanie/zrušenie sledovania</li><li>Opravený problém s príbehmi</li><li>Pridané: Noví spoloční priatelia, Už nie sú spoloční, Nedávno vami sledovaní, Znova vás začali sledovať</li><li>Ohodnoťte nás 5 hviezdičkami, ak sa vám aplikácia páči</li></ul>"
   ],
   "sl": [
     "<b>Kaj je novega</b>",
-    "<ul><li>Odpravljene večje napake</li><li>Odpravljena težava s sinhronizacijo sledilcev in interakcij</li><li>Popravljeno sledenje/prenehanje sledenja</li><li>Odpravljena težava z zgodbami</li><li>Dodano: Novi skupni prijatelji, Ni več vzajemno, Nedavno ste začeli slediti, Ponovno vam sledi</li><li>Ocenite nas s 5 zvezdicami, če vam je aplikacija všeč</li></ul>"
+    "<ul><li>Odpravljene večje napake</li><li>Ob odjavi obdržite ali izbrišite zgodovino računa.</li><li>Izboljšano preklapljanje med računi in varnost prijave.</li><li>Odpravljena težava s sinhronizacijo sledilcev in interakcij</li><li>Popravljeno sledenje/prenehanje sledenja</li><li>Odpravljena težava z zgodbami</li><li>Dodano: Novi skupni prijatelji, Niso več skupni, Nedavno ste začeli slediti, Ponovno vam sledi</li><li>Ocenite nas s 5 zvezdicami, če vam je aplikacija všeč</li></ul>"
   ],
   "ca": [
     "<b>Novetats</b>",
-    "<ul><li>Errors importants solucionats</li><li>Problema de sincronització de seguidors i interaccions solucionat</li><li>Seguir/Deixar de seguir solucionat</li><li>Problema amb les històries solucionat</li><li>Afegit: Nous amics en comú, Ja no són mutus, Seguits recentment per tu, T'ha tornat a seguir</li><li>Valora'ns amb 5 estrelles si t'agrada l'aplicació</li></ul>"
+    "<ul><li>S'han corregit errors importants</li><li>Conserva o suprimeix l'historial del compte en tancar la sessió.</li><li>S'ha millorat el canvi de compte i la seguretat d'inici de sessió.</li><li>S'ha corregit el problema de sincronització de seguidors i interaccions</li><li>S'ha corregit la funció Seguir/Deixar de seguir</li><li>S'ha corregit el problema amb les històries</li><li>S'ha afegit: Nous amics en comú, Ja no són en comú, Seguits recentment per tu, T'ha tornat a seguir</li><li>Valora'ns amb 5 estrelles si t'agrada l'aplicació</li></ul>"
   ],
   "mk": [
-    "<b>Што е ново</b>",
-    "<ul><li>Поправени се поголеми грешки</li><li>Поправен е проблемот со синхронизација на следбеници и интеракции</li><li>Поправено е следење/отследување</li><li>Поправен е проблемот со приказните</li><li>Додадено: Нови заеднички пријатели, Веќе не се заемни, Неодамна заследени од вас, Повторно ве заследија</li><li>Оценете нè со 5 ѕвездички ако ви се допаѓа апликацијата</li></ul>"
+    "<b>Што има ново</b>",
+    "<ul><li>Поправени се големи грешки</li><li>Зачувајте или избришете ја историјата на сметката при одјавување.</li><li>Подобрено префрлување на сметки и безбедност при најавување.</li><li>Поправен е проблемот со синхронизација на следбеници и интеракции</li><li>Поправено следење/отследување</li><li>Поправен е проблемот со приказните</li><li>Додадено: Нови заеднички пријатели, Повеќе не се заеднички, Неодамна заследени од вас, Повторно ве заследија</li><li>Оценете нè со 5 ѕвезди ако ви се допаѓа апликацијата</li></ul>"
   ],
   "sq": [
     "<b>Çfarë ka të re</b>",
-    "<ul><li>U rregulluan gabimet kryesore</li><li>U rregullua problemi i sinkronizimit të ndjekësve dhe ndërveprimeve</li><li>U rregullua ndjekja/heqja e ndjekjes</li><li>U rregullua problemi me historitë</li><li>U shtuan: Miq të rinj të përbashkët, Nuk janë më të ndërsjellë, Të ndjekur së fundmi nga ju, Ju ndoqën përsëri</li><li>Na vlerësoni me 5 yje nëse ju pëlqen aplikacioni</li></ul>"
+    "<ul><li>Janë rregulluar gabime të mëdha</li><li>Ruani ose fshini historikun e llogarisë kur dilni.</li><li>Është përmirësuar ndërrimi i llogarive dhe siguria e hyrjes.</li><li>Është rregulluar problemi i sinkronizimit të ndjekësve dhe ndërveprimeve</li><li>Është rregulluar Ndiq/Hiq ndjekjen</li><li>Është rregulluar problemi me Historitë</li><li>Janë shtuar: Miq të rinj të përbashkët, Nuk janë më të përbashkët, Të ndjekur së fundmi nga ju, Ju ndoqën përsëri</li><li>Na vlerësoni me 5 yje nëse ju pëlqen aplikacioni</li></ul>"
   ],
   "ml": [
     "<b>പുതിയതെന്താണ്</b>",
-    "<ul><li>പ്രധാന ബഗുകൾ പരിഹരിച്ചു</li><li>ഫോളോവേഴ്‌സ്, ഇന്ററാക്ഷൻ സിങ്ക് പ്രശ്നം പരിഹരിച്ചു</li><li>ഫോളോ/അൺഫോളോ പരിഹരിച്ചു</li><li>സ്റ്റോറീസ് പ്രശ്നം പരിഹരിച്ചു</li><li>പുതുതായി ചേർത്തവ: പുതിയ മ്യൂച്വൽ ഫ്രണ്ട്സ്, ഇപ്പോൾ മ്യൂച്വൽ അല്ല, നിങ്ങൾ അടുത്തിടെ ഫോളോ ചെയ്തവർ, നിങ്ങളെ വീണ്ടും ഫോളോ ചെയ്തവർ</li><li>ആപ്പ് ഇഷ്ടപ്പെട്ടെങ്കിൽ ഞങ്ങൾക്ക് 5 നക്ഷത്രങ്ങൾ നൽകുക</li></ul>"
+    "<ul><li>പ്രധാന ബഗുകൾ പരിഹരിച്ചു</li><li>ലോഗ് ഔട്ട് ചെയ്യുമ്പോൾ അക്കൗണ്ട് ഹിസ്റ്ററി നിലനിർത്തുക അല്ലെങ്കിൽ ഇല്ലാതാക്കുക.</li><li>അക്കൗണ്ട് സ്വിച്ചിംഗും ലോഗിൻ സുരക്ഷയും മെച്ചപ്പെടുത്തി.</li><li>ഫോളോവേഴ്‌സ്, ഇന്ററാക്ഷൻസ് സിങ്ക് പ്രശ്നം പരിഹരിച്ചു</li><li>ഫോളോ/അൺഫോളോ പരിഹരിച്ചു</li><li>സ്റ്റോറീസ് പ്രശ്നം പരിഹരിച്ചു</li><li>പുതിയ മ്യൂച്വൽ ഫ്രണ്ട്സ്, ഇനി മ്യൂച്വൽ അല്ല, നിങ്ങൾ അടുത്തിടെ ഫോളോ ചെയ്തവർ, നിങ്ങളെ വീണ്ടും ഫോളോ ചെയ്തവർ എന്നിവ ചേർത്തു</li><li>ആപ്പ് ഇഷ്ടപ്പെട്ടെങ്കിൽ ഞങ്ങൾക്ക് 5 നക്ഷത്രങ്ങൾ നൽകുക</li></ul>"
   ],
   "sr": [
     "<b>Шта је ново</b>",
-    "<ul><li>Исправљене су веће грешке</li><li>Решен је проблем синхронизације пратилаца и интеракција</li><li>Поправљено је праћење/престанак праћења</li><li>Решен је проблем са причама</li><li>Додато: Нови заједнички пријатељи, Више нису узајамни, Недавно сте запратили, Поново вас прати</li><li>Оцените нас са 5 звездица ако вам се свиђа апликација</li></ul>"
+    "<ul><li>Исправљене су велике грешке</li><li>Задржите или избришите историју налога приликом одјављивања.</li><li>Побољшано пребацивање налога и безбедност пријављивања.</li><li>Исправљен је проблем са синхронизацијом пратилаца и интеракција</li><li>Исправљено праћење/престанак праћења</li><li>Исправљен је проблем са причама</li><li>Додато: Нови заједнички пријатељи, Више нису заједнички, Недавно сте запратили, Поново вас прате</li><li>Оцените нас са 5 звездица ако вам се свиђа апликација</li></ul>"
   ],
   "sv": [
     "<b>Nyheter</b>",
-    "<ul><li>Större buggar åtgärdade</li><li>Synkroniseringsproblem för följare och interaktioner åtgärdat</li><li>Följ/Sluta följa åtgärdat</li><li>Problem med händelser åtgärdat</li><li>Tillagt: Nya gemensamma vänner, Inte längre ömsesidiga, Nyligen följda av dig, Började följa dig igen</li><li>Betygsätt oss med 5 stjärnor om du gillar appen</li></ul>"
+    "<ul><li>Större buggar åtgärdade</li><li>Behåll eller radera kontohistorik när du loggar ut.</li><li>Förbättrat kontobyte och inloggningssäkerhet.</li><li>Synkroniseringsproblem för följare och interaktioner åtgärdat</li><li>Följ/Sluta följa åtgärdat</li><li>Problem med händelser åtgärdat</li><li>Lagt till: Nya gemensamma vänner, Inte längre gemensamma, Nyligen följda av dig, Började följa dig igen</li><li>Betygsätt oss med 5 stjärnor om du gillar appen</li></ul>"
   ],
   "ko": [
     "<b>새로운 기능</b>",
-    "<ul><li>주요 버그 수정</li><li>팔로워 및 상호작용 동기화 문제 수정</li><li>팔로우/언팔로우 문제 수정</li><li>스토리 문제 수정</li><li>추가됨: 새로운 함께 아는 친구, 더 이상 맞팔로우 아님, 최근 내가 팔로우한 사용자, 나를 다시 팔로우한 사용자</li><li>앱이 마음에 드시면 별점 5점을 남겨주세요</li></ul>"
+    "<ul><li>주요 버그 수정</li><li>로그아웃 시 계정 기록을 유지하거나 삭제합니다.</li><li>계정 전환 및 로그인 보안이 개선되었습니다.</li><li>팔로워 및 상호작용 동기화 문제 수정</li><li>팔로우/언팔로우 오류 수정</li><li>스토리 문제 수정</li><li>새로운 함께 아는 친구, 더 이상 함께 아는 친구가 아님, 내가 최근에 팔로우함, 나를 다시 팔로우함 추가</li><li>앱이 마음에 드시면 별점 5점을 남겨주세요</li></ul>"
   ],
   "af": [
     "<b>Wat is nuut</b>",
-    "<ul><li>Groot foute reggestel</li><li>Volgers- en interaksie-sinkroniseringskwessie reggestel</li><li>Volg/Ontvolg reggestel</li><li>Stories-kwessie reggestel</li><li>Bygevoeg: Nuwe gemeenskaplike vriende, Nie meer wedersyds nie, Onlangs deur jou gevolg, Het jou weer gevolg</li><li>Gradeer ons 5 sterre as jy van die toepassing hou</li></ul>"
+    "<ul><li>Groot foute reggestel</li><li>Behou of vee rekeninggeskiedenis uit wanneer jy uitteken.</li><li>Verbeterde rekeningwisseling en aanmeldveiligheid.</li><li>Volgers- en interaksies-sinchronisasieprobleem reggestel</li><li>Volg/Ontvolg reggestel</li><li>Stories-probleem reggestel</li><li>Nuwe gemeenskaplike vriende, Nie meer gemeenskaplik nie, Onlangs deur jou gevolg, Het jou weer gevolg bygevoeg</li><li>Gradeer ons 5 sterre as jy van die toepassing hou</li></ul>"
   ],
   "in": [
     "<b>Apa yang Baru</b>",
-    "<ul><li>Perbaikan Bug Utama</li><li>Masalah Sinkronisasi Pengikut dan Interaksi Diperbaiki</li><li>Ikuti/Berhenti Mengikuti Diperbaiki</li><li>Masalah Cerita Diperbaiki</li><li>Ditambahkan: Teman Saling Mengikuti Baru, Tidak Lagi Saling Mengikuti, Baru Saja Anda Ikuti, Mengikuti Anda Kembali</li><li>Beri Kami Nilai 5 Bintang Jika Anda Menyukai Aplikasi Ini</li></ul>"
+    "<ul><li>Bug Utama Diperbaiki</li><li>Simpan atau hapus riwayat akun saat keluar.</li><li>Peralihan akun dan keamanan login ditingkatkan.</li><li>Masalah Sinkronisasi Pengikut dan Interaksi Diperbaiki</li><li>Ikuti/Batal Ikuti Diperbaiki</li><li>Masalah Cerita Diperbaiki</li><li>Menambahkan Teman Bersama Baru, Tidak Lagi Bersama, Baru Saja Anda Ikuti, Mengikuti Anda Kembali</li><li>Beri Kami Nilai 5 Bintang Jika Anda Menyukai Aplikasi Ini</li></ul>"
   ],
   "ms": [
     "<b>Apa yang Baharu</b>",
-    "<ul><li>Pepijat Utama Dibaiki</li><li>Isu Penyegerakan Pengikut dan Interaksi Dibaiki</li><li>Ikut/Nyahikut Dibaiki</li><li>Isu Cerita Dibaiki</li><li>Ditambah: Rakan Sepunya Baharu, Tidak Lagi Saling Mengikuti, Baru Diikuti Oleh Anda, Mengikuti Anda Semula</li><li>Nilaikan Kami 5 Bintang Jika Anda Menyukai Aplikasi Ini</li></ul>"
+    "<ul><li>Pepijat Utama Dibetulkan</li><li>Simpan atau padam sejarah akaun semasa log keluar.</li><li>Penukaran akaun dan keselamatan log masuk dipertingkatkan.</li><li>Isu Penyegerakan Pengikut dan Interaksi Dibetulkan</li><li>Ikut/Nyahikut Dibetulkan</li><li>Isu Cerita Dibetulkan</li><li>Menambah Rakan Sepunya Baharu, Tidak Lagi Sepunya, Baru Diikuti Oleh Anda, Mengikuti Anda Semula</li><li>Nilaikan Kami 5 Bintang Jika Anda Suka Aplikasi Ini</li></ul>"
   ],
   "el": [
     "<b>Τι νέο υπάρχει</b>",
-    "<ul><li>Διορθώθηκαν σημαντικά σφάλματα</li><li>Διορθώθηκε το πρόβλημα συγχρονισμού ακολούθων και αλληλεπιδράσεων</li><li>Διορθώθηκε η λειτουργία ακολούθησης/κατάργησης ακολούθησης</li><li>Διορθώθηκε το πρόβλημα με τις ιστορίες</li><li>Προστέθηκαν: Νέοι κοινοί φίλοι, Όχι πλέον αμοιβαίοι, Ακολουθήσατε πρόσφατα, Σας ακολούθησαν ξανά</li><li>Βαθμολογήστε μας με 5 αστέρια αν σας αρέσει η εφαρμογή</li></ul>"
+    "<ul><li>Διορθώθηκαν σημαντικά σφάλματα</li><li>Διατηρήστε ή διαγράψτε το ιστορικό λογαριασμού κατά την αποσύνδεση.</li><li>Βελτιωμένη εναλλαγή λογαριασμών και ασφάλεια σύνδεσης.</li><li>Διορθώθηκε το πρόβλημα συγχρονισμού ακολούθων και αλληλεπιδράσεων</li><li>Διορθώθηκε η λειτουργία Ακολούθηση/Διακοπή ακολούθησης</li><li>Διορθώθηκε το πρόβλημα με τις Ιστορίες</li><li>Προστέθηκαν: Νέοι κοινοί φίλοι, Όχι πλέον κοινοί, Ακολουθήσατε πρόσφατα, Σας ακολούθησαν ξανά</li><li>Βαθμολογήστε μας με 5 αστέρια αν σας αρέσει η εφαρμογή</li></ul>"
   ],
   "it": [
     "<b>Novità</b>",
-    "<ul><li>Risolti bug importanti</li><li>Risolto il problema di sincronizzazione di follower e interazioni</li><li>Risolto il problema Segui/Non seguire più</li><li>Risolto il problema delle storie</li><li>Aggiunti: Nuovi amici in comune, Non più reciproci, Seguiti di recente da te, Ha ricominciato a seguirti</li><li>Valutaci con 5 stelle se ti piace l'app</li></ul>"
+    "<ul><li>Risolti bug importanti</li><li>Mantieni o elimina la cronologia dell'account quando esci.</li><li>Migliorati il cambio account e la sicurezza di accesso.</li><li>Risolto il problema di sincronizzazione di follower e interazioni</li><li>Risolto il problema Segui/Non seguire più</li><li>Risolto il problema delle Storie</li><li>Aggiunti: Nuovi amici in comune, Non più in comune, Seguiti di recente da te, Ha ricominciato a seguirti</li><li>Valutaci con 5 stelle se ti piace l'app</li></ul>"
   ],
   "es": [
     "<b>Novedades</b>",
-    "<ul><li>Errores importantes solucionados</li><li>Problema de sincronización de seguidores e interacciones solucionado</li><li>Seguir/Dejar de seguir solucionado</li><li>Problema con las historias solucionado</li><li>Añadido: Nuevos amigos en común, Ya no son mutuos, Seguidos recientemente por ti, Te volvió a seguir</li><li>Califícanos con 5 estrellas si te gusta la aplicación</li></ul>"
+    "<ul><li>Errores importantes corregidos</li><li>Conserva o elimina el historial de la cuenta al cerrar sesión.</li><li>Se mejoró el cambio de cuenta y la seguridad de inicio de sesión.</li><li>Se corrigió el problema de sincronización de seguidores e interacciones</li><li>Se corrigió la función Seguir/Dejar de seguir</li><li>Se corrigió el problema con las Historias</li><li>Se añadió: Nuevos amigos en común, Ya no son en común, Seguidos recientemente por ti, Volvió a seguirte</li><li>Califícanos con 5 estrellas si te gusta la aplicación</li></ul>"
   ],
   "et": [
     "<b>Mis on uut</b>",
-    "<ul><li>Suuremad vead parandatud</li><li>Jälgijate ja interaktsioonide sünkroonimise probleem parandatud</li><li>Jälgimine / jälgimise lõpetamine parandatud</li><li>Lugude probleem parandatud</li><li>Lisatud: Uued ühised sõbrad, Pole enam vastastikused, Sinu poolt hiljuti jälgitud, Hakkas sind uuesti jälgima</li><li>Hinda meid 5 tärniga, kui rakendus sulle meeldib</li></ul>"
+    "<ul><li>Parandatud olulised vead</li><li>Säilita või kustuta konto ajalugu väljalogimisel.</li><li>Täiustatud kontode vahetamine ja sisselogimise turvalisus.</li><li>Parandatud jälgijate ja interaktsioonide sünkroonimise probleem</li><li>Parandatud jälgimine / jälgimise lõpetamine</li><li>Parandatud lugude probleem</li><li>Lisatud: Uued ühised sõbrad, Pole enam ühised, Sinu poolt hiljuti jälgitud, Hakkas sind uuesti jälgima</li><li>Hinda meid 5 tärniga, kui rakendus sulle meeldib</li></ul>"
   ],
   "cs": [
     "<b>Co je nového</b>",
-    "<ul><li>Opraveny závažné chyby</li><li>Opraven problém se synchronizací sledujících a interakcí</li><li>Opraveno sledování / zrušení sledování</li><li>Opraven problém s příběhy</li><li>Přidáno: Noví společní přátelé, Již nejsou vzájemní, Nedávno jste začali sledovat, Znovu vás sleduje</li><li>Ohodnoťte nás 5 hvězdičkami, pokud se vám aplikace líbí</li></ul>"
+    "<ul><li>Opraveny závažné chyby</li><li>Ponechte nebo smažte historii účtu při odhlášení.</li><li>Vylepšeno přepínání účtů a zabezpečení přihlášení.</li><li>Opraven problém se synchronizací sledujících a interakcí</li><li>Opraveno sledování / zrušení sledování</li><li>Opraven problém s příběhy</li><li>Přidáno: Noví společní přátelé, Již nejsou společní, Nedávno vámi sledovaní, Znovu vás začali sledovat</li><li>Ohodnoťte nás 5 hvězdičkami, pokud se vám aplikace líbí</li></ul>"
   ],
   "eu": [
-    "<b>Zer berri</b>",
-    "<ul><li>Akats nagusiak konpondu dira</li><li>Jarraitzaileen eta interakzioen sinkronizazio-arazoa konpondu da</li><li>Jarraitu/Jarraitzeari utzi konpondu da</li><li>Istorioen arazoa konpondu da</li><li>Gehituta: Lagun komun berriak, Jada ez dira elkarrekikoak, Zuk duela gutxi jarraituak, Berriro jarraitu zaitu</li><li>Baloratu gaitzazu 5 izarrekin aplikazioa gustuko baduzu</li></ul>"
+    "<b>Nobedadeak</b>",
+    "<ul><li>Akats nagusiak konpondu dira</li><li>Mantendu edo ezabatu kontuaren historia saioa amaitzean.</li><li>Kontu-aldaketa eta saioa hasteko segurtasuna hobetu dira.</li><li>Jarraitzaileen eta elkarrekintzen sinkronizazio-arazoa konpondu da</li><li>Jarraitu/Jarraitzeari utzi funtzioa konpondu da</li><li>Istorioen arazoa konpondu da</li><li>Gehituta: Lagun komun berriak, Jada ez dira komunak, Zuk duela gutxi jarraituak, Berriro jarraitu zaitu</li><li>Baloratu gaitzazu 5 izarrekin aplikazioa gustatzen bazaizu</li></ul>"
   ],
   "ar": [
     "<b>ما الجديد</b>",
-    "<ul><li>إصلاح الأخطاء الرئيسية</li><li>إصلاح مشكلة مزامنة المتابعين والتفاعلات</li><li>إصلاح مشكلة المتابعة/إلغاء المتابعة</li><li>إصلاح مشكلة القصص</li><li>تمت إضافة: أصدقاء مشتركون جدد، لم يعودوا متابعين بشكل متبادل، تابعتهم مؤخرًا، أعادوا متابعتك</li><li>قيّمنا بـ 5 نجوم إذا أعجبك التطبيق</li></ul>"
+    "<ul><li>تم إصلاح الأخطاء الرئيسية</li><li>الاحتفاظ بسجل الحساب أو حذفه عند تسجيل الخروج.</li><li>تحسين التبديل بين الحسابات وأمان تسجيل الدخول.</li><li>تم إصلاح مشكلة مزامنة المتابعين والتفاعلات</li><li>تم إصلاح مشكلة المتابعة/إلغاء المتابعة</li><li>تم إصلاح مشكلة القصص</li><li>تمت إضافة: أصدقاء مشتركون جدد، لم يعودوا مشتركين، تابعتهم مؤخرًا، أعادوا متابعتك</li><li>قيّمنا بـ 5 نجوم إذا أعجبك التطبيق</li></ul>"
   ],
   "vi": [
     "<b>Có gì mới</b>",
-    "<ul><li>Đã sửa các lỗi nghiêm trọng</li><li>Đã sửa lỗi đồng bộ người theo dõi và tương tác</li><li>Đã sửa lỗi Theo dõi/Bỏ theo dõi</li><li>Đã sửa lỗi Tin (Stories)</li><li>Đã thêm: Bạn chung mới, Không còn theo dõi lẫn nhau, Bạn mới theo dõi gần đây, Đã theo dõi lại bạn</li><li>Hãy đánh giá 5 sao nếu bạn thích ứng dụng</li></ul>"
+    "<ul><li>Đã sửa các lỗi nghiêm trọng</li><li>Giữ hoặc xóa lịch sử tài khoản khi đăng xuất.</li><li>Cải thiện việc chuyển đổi tài khoản và bảo mật đăng nhập.</li><li>Đã sửa lỗi đồng bộ hóa người theo dõi và tương tác</li><li>Đã sửa lỗi Theo dõi/Bỏ theo dõi</li><li>Đã sửa lỗi Tin (Stories)</li><li>Đã thêm: Bạn chung mới, Không còn là bạn chung, Bạn mới theo dõi gần đây, Đã theo dõi lại bạn</li><li>Hãy đánh giá chúng tôi 5 sao nếu bạn thích ứng dụng</li></ul>"
   ],
   "th": [
     "<b>มีอะไรใหม่</b>",
-    "<ul><li>แก้ไขข้อบกพร่องที่สำคัญแล้ว</li><li>แก้ไขปัญหาการซิงค์ผู้ติดตามและการโต้ตอบแล้ว</li><li>แก้ไขปัญหาการติดตาม/เลิกติดตามแล้ว</li><li>แก้ไขปัญหาสตอรี่แล้ว</li><li>เพิ่มใหม่: เพื่อนร่วมกันใหม่, ไม่ได้ติดตามกันและกันแล้ว, คุณเพิ่งติดตามเมื่อเร็วๆ นี้, กลับมาติดตามคุณอีกครั้ง</li><li>ให้คะแนนเรา 5 ดาวหากคุณชอบแอปนี้</li></ul>"
+    "<ul><li>แก้ไขข้อผิดพลาดร้ายแรงแล้ว</li><li>เก็บหรือลบประวัติบัญชีเมื่อออกจากระบบ</li><li>ปรับปรุงการสลับบัญชีและความปลอดภัยในการเข้าสู่ระบบ</li><li>แก้ไขปัญหาการซิงค์ผู้ติดตามและการโต้ตอบแล้ว</li><li>แก้ไขการติดตาม/เลิกติดตามแล้ว</li><li>แก้ไขปัญหาสตอรี่แล้ว</li><li>เพิ่มเพื่อนร่วมกันใหม่, ไม่ได้เป็นเพื่อนร่วมกันอีกต่อไป, ที่คุณเพิ่งติดตามเมื่อเร็วๆ นี้, กลับมาติดตามคุณอีกครั้ง</li><li>ให้คะแนนเรา 5 ดาวหากคุณชอบแอปนี้</li></ul>"
   ],
   "ja": [
     "<b>新機能</b>",
-    "<ul><li>重大なバグを修正しました</li><li>フォロワーとインタラクションの同期の問題を修正しました</li><li>フォロー/フォロー解除の不具合を修正しました</li><li>ストーリーの不具合を修正しました</li><li>新規追加：新しい共通の友達、相互フォロー解除、最近フォローしたユーザー、再フォローされたユーザー</li><li>アプリを気に入っていただけたら、5つ星の評価をお願いします</li></ul>"
+    "<ul><li>重大なバグを修正しました</li><li>ログアウト時にアカウント履歴を保持または削除できるようになりました。</li><li>アカウントの切り替えとログインの安全性を向上させました。</li><li>フォロワーとインタラクションの同期の問題を修正しました</li><li>フォロー/フォロー解除の不具合を修正しました</li><li>ストーリーの不具合を修正しました</li><li>新しい共通の友達、共通ではなくなった友達、最近フォローしたユーザー、再フォローされたユーザーを追加しました</li><li>アプリを気に入っていただけたら、5つ星の評価をお願いします</li></ul>"
   ],
   "az": [
-    "<b>Nə yenilik var</b>",
-    "<ul><li>Əsas xətalar düzəldildi</li><li>İzləyicilər və qarşılıqlı əlaqə sinxronizasiya problemi həll edildi</li><li>İzləmə/İzləmədən çıxarma düzəldildi</li><li>Hekayələr problemi həll edildi</li><li>Əlavə edildi: Yeni ortaq dostlar, Artıq qarşılıqlı deyil, Son zamanlar izlədikləriniz, Sizi yenidən izlədi</li><li>Tətbiqi bəyənirsinizsə, bizə 5 ulduz verin</li></ul>"
+    "<b>Yeniliklər</b>",
+    "<ul><li>Əsas xətalar düzəldildi</li><li>Çıxış edərkən hesab tarixçəsini saxlayın və ya silin.</li><li>Hesab dəyişdirmə və giriş təhlükəsizliyi təkmilləşdirildi.</li><li>İzləyicilər və qarşılıqlı əlaqələrin sinxronizasiya problemi düzəldildi</li><li>İzləmə/İzləmədən çıxarma düzəldildi</li><li>Hekayələr problemi düzəldildi</li><li>Əlavə edildi: Yeni ortaq dostlar, Artıq ortaq deyil, Sizin tərəfinizdən bu yaxınlarda izlənənlər, Sizi yenidən izləyənlər</li><li>Tətbiqi bəyənirsinizsə, bizə 5 ulduz verin</li></ul>"
   ],
   "fa": [
     "<b>تغییرات جدید</b>",
-    "<ul><li>رفع اشکالات اساسی</li><li>رفع مشکل همگام‌سازی دنبال‌کنندگان و تعاملات</li><li>رفع مشکل دنبال کردن/لغو دنبال کردن</li><li>رفع مشکل استوری‌ها</li><li>اضافه شدن: دوستان مشترک جدید، دیگر متقابل نیستند، اخیراً توسط شما دنبال شده‌اند، دوباره شما را دنبال کرده‌اند</li><li>اگر برنامه را دوست دارید، به ما ۵ ستاره بدهید</li></ul>"
+    "<ul><li>رفع اشکالات اساسی</li><li>نگه داشتن یا حذف تاریخچه حساب هنگام خروج از سیستم.</li><li>بهبود جابه‌جایی بین حساب‌ها و امنیت ورود.</li><li>رفع مشکل همگام‌سازی دنبال‌کنندگان و تعاملات</li><li>رفع مشکل دنبال کردن/لغو دنبال کردن</li><li>رفع مشکل استوری‌ها</li><li>اضافه شدن: دوستان مشترک جدید، دیگر مشترک نیستند، اخیراً توسط شما دنبال شده‌اند، دوباره شما را دنبال کردند</li><li>اگر از برنامه راضی هستید به ما ۵ ستاره بدهید</li></ul>"
   ],
   "pl": [
     "<b>Co nowego</b>",
-    "<ul><li>Naprawiono poważne błędy</li><li>Naprawiono problem z synchronizacją obserwujących i interakcji</li><li>Naprawiono obserwowanie/przestawanie obserwowania</li><li>Naprawiono problem z relacjami</li><li>Dodano: Nowi wspólni znajomi, Już nie wzajemni, Ostatnio zaobserwowani przez Ciebie, Ponownie Cię obserwuje</li><li>Oceń nas na 5 gwiazdek, jeśli podoba Ci się aplikacja</li></ul>"
+    "<ul><li>Naprawiono poważne błędy</li><li>Zachowaj lub usuń historię konta podczas wylogowywania.</li><li>Ulepszono przełączanie kont i bezpieczeństwo logowania.</li><li>Naprawiono problem z synchronizacją obserwujących i interakcji</li><li>Naprawiono funkcję Obserwuj/Przestań obserwować</li><li>Naprawiono problem z Relacjami</li><li>Dodano: Nowi wspólni znajomi, Już nie są wspólni, Ostatnio zaobserwowani przez Ciebie, Ponownie Cię zaobserwowali</li><li>Oceń nas na 5 gwiazdek, jeśli podoba Ci się aplikacja</li></ul>"
   ],
   "da": [
     "<b>Nyheder</b>",
-    "<ul><li>Større fejl rettet</li><li>Synkroniseringsproblem for følgere og interaktioner rettet</li><li>Følg/Følg ikke længere rettet</li><li>Problem med historier rettet</li><li>Tilføjet: Nye fælles venner, Ikke længere gensidige, Nyligt fulgt af dig, Fulgte dig igen</li><li>Giv os 5 stjerner, hvis du kan lide appen</li></ul>"
+    "<ul><li>Større fejl rettet</li><li>Behold eller slet kontohistorik, når du logger ud.</li><li>Forbedret kontoskift og loginsikkerhed.</li><li>Synkroniseringsproblem med følgere og interaktioner rettet</li><li>Følg/Følg ikke længere rettet</li><li>Problem med historier rettet</li><li>Tilføjet: Nye fælles venner, Ikke længere fælles, Senest fulgt af dig, Begyndte at følge dig igen</li><li>Giv os 5 stjerner, hvis du kan lide appen</li></ul>"
   ],
   "ro": [
     "<b>Ce este nou</b>",
-    "<ul><li>S-au remediat erori majore</li><li>S-a remediat problema de sincronizare a urmăritorilor și interacțiunilor</li><li>S-a remediat urmărirea/anularea urmăririi</li><li>S-a remediat problema cu poveștile</li><li>Adăugat: Prieteni comuni noi, Nu mai sunt reciproci, Urmăriți recent de tine, Te-a urmărit din nou</li><li>Acordă-ne 5 stele dacă îți place aplicația</li></ul>"
+    "<ul><li>Erori majore remediate</li><li>Păstrați sau ștergeți istoricul contului la deconectare.</li><li>Comutarea conturilor și siguranța conectării au fost îmbunătățite.</li><li>Problema de sincronizare a urmăritorilor și interacțiunilor a fost remediată</li><li>Funcția Urmărește/Nu mai urmări a fost remediată</li><li>Problema cu Poveștile a fost remediată</li><li>Adăugat: Prieteni comuni noi, Nu mai sunt comuni, Urmăriți recent de tine, Te-au urmărit din nou</li><li>Acordă-ne 5 stele dacă îți place aplicația</li></ul>"
   ],
   "nl": [
     "<b>Wat is er nieuw</b>",
-    "<ul><li>Grote bugs opgelost</li><li>Synchronisatieprobleem met volgers en interacties opgelost</li><li>Volgen/Ontvolgen opgelost</li><li>Probleem met verhalen opgelost</li><li>Toegevoegd: Nieuwe gemeenschappelijke vrienden, Niet meer wederzijds, Onlangs door jou gevolgd, Volgt je opnieuw</li><li>Beoordeel ons met 5 sterren als je de app leuk vindt</li></ul>"
+    "<ul><li>Grote bugs opgelost</li><li>Accountgeschiedenis behouden of verwijderen bij uitloggen.</li><li>Wisselen van account en inlogbeveiliging verbeterd.</li><li>Synchronisatieprobleem met volgers en interacties opgelost</li><li>Volgen/Ontvolgen opgelost</li><li>Probleem met Verhalen opgelost</li><li>Toegevoegd: Nieuwe gemeenschappelijke vrienden, Niet meer gemeenschappelijk, Onlangs door jou gevolgd, Volgt je weer</li><li>Beoordeel ons met 5 sterren als je de app leuk vindt</li></ul>"
   ],
   "tr": [
     "<b>Yenilikler</b>",
-    "<ul><li>Önemli hatalar düzeltildi</li><li>Takipçi ve etkileşim senkronizasyon sorunu düzeltildi</li><li>Takip et/Takipten çık düzeltildi</li><li>Hikayeler sorunu düzeltildi</li><li>Eklendi: Yeni ortak arkadaşlar, Artık karşılıklı değil, Yakın zamanda takip ettiklerin, Seni tekrar takip etti</li><li>Uygulamayı beğendiyseniz bize 5 yıldız verin</li></ul>"
+    "<ul><li>Önemli Hatalar Düzeltildi</li><li>Çıkış yaparken hesap geçmişini saklayın veya silin.</li><li>Hesap değiştirme ve giriş güvenliği iyileştirildi.</li><li>Takipçiler ve Etkileşimler Senkronizasyon Sorunu Düzeltildi</li><li>Takip Et/Takibi Bırak Düzeltildi</li><li>Hikayeler Sorunu Düzeltildi</li><li>Yeni Ortak Arkadaşlar, Artık Ortak Değil, Son Takip Ettiklerin, Seni Yeniden Takip Etti Eklendi</li><li>Uygulamayı Beğendiyseniz Bize 5 Yıldız Verin</li></ul>"
   ]
-
   }
 }
