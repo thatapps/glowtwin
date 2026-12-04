@@ -2,6 +2,11 @@
   "showDialogLogin": true,
   "showDialogMain": false,
   "dialogClosedVisible": true,
+  "version_filter": {
+    "enabled": true,
+    "min_app_version": 10,
+    "max_app_version": 41
+  },
   "languages": {
    "en": {
     "title": "Notice: Temporary Login Workaround & Upcoming Update",
