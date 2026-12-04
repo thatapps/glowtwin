@@ -1,8 +1,272 @@
 {
-  "showDialog": false,
-  "title": "Welcome!",
-  "text": "Check out our latest features.",
-  "imageUrl": "",
-  "buttonText": "Learn More",
-  "buttonLink": ""
+  "showDialogLogin": true,
+  "showDialogMain": false,
+  "dialogClosedVisible": true,
+  "languages": {
+   "en": {
+    "title": "Notice: Temporary Login Workaround & Upcoming Update",
+    "text": "We are currently addressing a technical issue impacting profile loading after login. A permanent patch is scheduled for release within the next few hours.\nTo bypass this issue in the meantime, please complete the following steps:\n1. Log in using your standard credentials.\n2. After your profile appears on screen, fully exit the app (close it from your device's background/recent apps).\n3. Reopen the app to restore normal access to your profile.\nThank you for your patience while we resolve this.",
+    "buttonText": "OK",
+    "dialogClosedText": "Close"
+  },
+  "de": {
+    "title": "Hinweis: Vorübergehende Lösung bei Anmeldeproblemen & bevorstehendes Update",
+    "text": "Wir beheben derzeit ein technisches Problem, das das Laden des Profils nach der Anmeldung beeinträchtigt. Ein dauerhafter Patch wird in den nächsten Stunden veröffentlicht.\nUm dieses Problem in der Zwischenzeit zu umgehen, führen Sie bitte die folgenden Schritte aus:\n1. Melden Sie sich mit Ihren regulären Zugangsdaten an.\n2. Nachdem Ihr Profil auf dem Bildschirm angezeigt wird, beenden Sie die App vollständig (schließen Sie sie über den Hintergrund bzw. die zuletzt verwendeten Apps Ihres Geräts).\n3. Öffnen Sie die App erneut, um den normalen Zugriff auf Ihr Profil wiederherzustellen.\nVielen Dank für Ihre Geduld, während wir dieses Problem beheben.",
+    "buttonText": "OK",
+    "dialogClosedText": "Schließen"
+  },
+  "hi": {
+    "title": "सूचना: अस्थायी लॉगिन समाधान और आगामी अपडेट",
+    "text": "हम वर्तमान में लॉगिन के बाद प्रोफ़ाइल लोड होने को प्रभावित करने वाली एक तकनीकी समस्या का समाधान कर रहे हैं। अगले कुछ घंटों के भीतर एक स्थायी पैच जारी होने वाला है।\nइस बीच इस समस्या से बचने के लिए, कृपया निम्नलिखित चरणों को पूरा करें:\n1. अपने सामान्य लॉगिन विवरण का उपयोग करके लॉग इन करें।\n2. स्क्रीन पर आपकी प्रोफ़ाइल दिखाई देने के बाद, ऐप से पूरी तरह बाहर निकलें (इसे अपने डिवाइस के बैकग्राउंड/रीसेंट ऐप्स से बंद करें)।\n3. अपनी प्रोफ़ाइल तक सामान्य पहुंच बहाल करने के लिए ऐप को फिर से खोलें।\nजब तक हम इसका समाधान करते हैं, तब तक आपके धैर्य के लिए धन्यवाद।",
+    "buttonText": "ठीक है",
+    "dialogClosedText": "बंद करें"
+  },
+  "be": {
+    "title": "Паведамленне: часовае рашэнне праблемы са ўваходам і хуткае абнаўленне",
+    "text": "Зараз мы вырашаем тэхнічную праблему, якая ўплывае на загрузку профілю пасля ўваходу. Выпуск пастаяннага выпраўлення запланаваны на бліжэйшыя некалькі гадзін.\nКаб абысці гэтую праблему тым часам, выканайце наступныя крокі:\n1. Увайдзіце, выкарыстоўваючы свае звычайныя ўліковыя даныя.\n2. Пасля таго як ваш профіль з'явіцца на экране, цалкам выйдзіце з праграмы (закрыйце яе ў фонавым рэжыме / са спісу нядаўніх праграм вашай прылады).\n3. Зноў адкрыйце праграму, каб аднавіць звычайны доступ да вашага профілю.\nДзякуй за ваша цярпенне, пакуль мы вырашаем гэтае пытанне.",
+    "buttonText": "ОК",
+    "dialogClosedText": "Закрыць"
+  },
+  "fi": {
+    "title": "Ilmoitus: Tilapäinen kirjautumisen kiertotapa ja tuleva päivitys",
+    "text": "Selvitämme parhaillaan teknistä ongelmaa, joka vaikuttaa profiilin latautumiseen kirjautumisen jälkeen. Pysyvä korjaus on tarkoitus julkaista muutaman tunnin kuluessa.\nVoit ohittaa ongelman sillä välin noudattamalla seuraavia ohjeita:\n1. Kirjaudu sisään tavanomaisilla tunnuksillasi.\n2. Kun profiilisi tulee näkyviin ruudulle, poistu sovelluksesta kokonaan (sulje se laitteen taustasovelluksista / viimeisimmistä sovelluksista).\n3. Avaa sovellus uudelleen palauttaaksesi normaalin pääsyn profiiliisi.\nKiitos kärsivällisyydestäsi, kun ratkaisemme tätä ongelmaa.",
+    "buttonText": "OK",
+    "dialogClosedText": "Sulje"
+  },
+  "ru": {
+    "title": "Уведомление: временное решение проблемы со входом и скорое обновление",
+    "text": "В настоящее время мы устраняем техническую проблему, влияющую на загрузку профиля после входа. Выпуск постоянного исправления запланирован на ближайшие несколько часов.\nЧтобы обойти эту проблему в данный момент, выполните следующие шаги:\n1. Войдите в систему, используя свои обычные учетные данные.\n2. После появления вашего профиля на экране полностью выйдите из приложения (закройте его в фоновом режиме / из списка недавних приложений вашего устройства).\n3. Снова откройте приложение, чтобы восстановить обычный доступ к вашему профилю.\nБлагодарим за терпение, пока мы решаем эту проблему.",
+    "buttonText": "ОК",
+    "dialogClosedText": "Закрыть"
+  },
+  "pt": {
+    "title": "Aviso: Solução Temporária de Login e Atualização em Breve",
+    "text": "No momento, estamos resolvendo um problema técnico que afeta o carregamento do perfil após o login. O lançamento de uma correção permanente está previsto para as próximas horas.\nPara contornar esse problema enquanto isso, siga estas etapas:\n1. Faça login usando suas credenciais padrão.\n2. Depois que seu perfil aparecer na tela, saia totalmente do aplicativo (feche-o nos aplicativos em segundo plano/recentes do seu dispositivo).\n3. Reabra o aplicativo para restaurar o acesso normal ao seu perfil.\nAgradecemos sua paciência enquanto resolvemos isso.",
+    "buttonText": "OK",
+    "dialogClosedText": "Fechar"
+  },
+  "bg": {
+    "title": "Известие: Временно решение при влизане и предстояща актуализация",
+    "text": "В момента отстраняваме технически проблем, засягащ зареждането на профила след влизане. Постоянна корекция е планирана за пускане през следващите няколко часа.\nЗа да заобиколите този проблем междувременно, моля, изпълнете следните стъпки:\n1. Влезте, като използвате стандартните си данни за вход.\n2. След като профилът ви се появи на екрана, излезте напълно от приложението (затворете го от фоновите/скорошните приложения на устройството си).\n3. Отворете отново приложението, за да възстановите нормалния достъп до профила си.\nБлагодарим ви за търпението, докато разрешим този проблем.",
+    "buttonText": "ОК",
+    "dialogClosedText": "Затвори"
+  },
+  "fil": {
+    "title": "Paunawa: Pansamantalang Solusyon sa Pag-login at Paparating na Update",
+    "text": "Kasalukuyan naming tinutugunan ang isang teknikal na isyu na nakakaapekto sa pag-load ng profile pagkatapos mag-login. Nakatakdang ilabas ang permanenteng patch sa loob ng susunod na ilang oras.\nUpang maiwasan ang isyung ito pansamantala, mangyaring kumpletuhin ang mga sumusunod na hakbang:\n1. Mag-log in gamit ang iyong karaniwang mga kredensyal.\n2. Pagkatapos lumabas ng iyong profile sa screen, ganap na lumabas sa app (isara ito mula sa background/recent apps ng iyong device).\n3. Buksan muli ang app upang maibalik ang normal na access sa iyong profile.\nSalamat sa iyong pasensya habang inaayos namin ito.",
+    "buttonText": "OK",
+    "dialogClosedText": "Isara"
+  },
+  "lt": {
+    "title": "Pranešimas: laikinas prisijungimo problemos sprendimo būdas ir būsimas atnaujinimas",
+    "text": "Šiuo metu sprendžiame techninę problemą, turinčią įtakos profilio įkėlimui po prisijungimo. Nuolatinį pataisymą planuojama išleisti per kelias ateinančias valandas.\nNorėdami tuo tarpu apeiti šią problemą, atlikite šiuos veiksmus:\n1. Prisijunkite naudodami savo įprastus prisijungimo duomenis.\n2. Kai ekrane pasirodys jūsų profilis, visiškai išeikite iš programėlės (uždarykite ją įrenginio fone / naujausių programėlių sąraše).\n3. Vėl atidarykite programėlę, kad atkurtumėte įprastą prieigą prie savo profilio.\nDėkojame už jūsų kantrybę, kol sprendžiame šią problemą.",
+    "buttonText": "Gerai",
+    "dialogClosedText": "Uždaryti"
+  },
+  "hr": {
+    "title": "Obavijest: Privremeno zaobilazno rješenje za prijavu i nadolazeće ažuriranje",
+    "text": "Trenutačno rješavamo tehnički problem koji utječe na učitavanje profila nakon prijave. Objava trajne zakrpe planirana je u sljedećih nekoliko sati.\nKako biste u međuvremenu zaobišli ovaj problem, dovršite sljedeće korake:\n1. Prijavite se koristeći svoje standardne vjerodajnice.\n2. Nakon što se vaš profil pojavi na zaslonu, potpuno izađite iz aplikacije (zatvorite je iz pozadinskih/nedavnih aplikacija uređaja).\n3. Ponovno otvorite aplikaciju kako biste vratili normalan pristup svom profilu.\nHvala vam na strpljenju dok ovo rješavamo.",
+    "buttonText": "U redu",
+    "dialogClosedText": "Zatvori"
+  },
+  "fr": {
+    "title": "Avis : Solution de contournement temporaire de connexion et mise à jour à venir",
+    "text": "Nous résolvons actuellement un problème technique affectant le chargement du profil après la connexion. La publication d'un correctif permanent est prévue dans les prochaines heures.\nPour contourner ce problème en attendant, veuillez suivre les étapes suivantes :\n1. Connectez-vous à l'aide de vos identifiants habituels.\n2. Une fois votre profil affiché à l'écran, quittez complètement l'application (fermez-la depuis les applications en arrière-plan ou récentes de votre appareil).\n3. Rouvrez l'application pour rétablir un accès normal à votre profil.\nMerci de votre patience pendant que nous résolvons ce problème.",
+    "buttonText": "OK",
+    "dialogClosedText": "Fermer"
+  },
+  "hu": {
+    "title": "Értesítés: Ideiglenes bejelentkezési megoldás és közelgő frissítés",
+    "text": "Jelenleg egy technikai probléma elhárításán dolgozunk, amely a bejelentkezés utáni profilbetöltést érinti. A végleges javítás kiadása a következő néhány órában várható.\nA probléma addigi megkerüléséhez kérjük, hajtsa végre az alábbi lépéseket:\n1. Jelentkezzen be a szokásos hitelesítő adataival.\n2. Miután a profilja megjelent a képernyőn, lépjen ki teljesen az alkalmazásból (zárja be az eszköz háttérben futó / legutóbbi alkalmazásai közül).\n3. Nyissa meg újra az alkalmazást a profiljához való normál hozzáférés helyreállításához.\nKöszönjük türelmét a probléma megoldásáig.",
+    "buttonText": "OK",
+    "dialogClosedText": "Bezárás"
+  },
+  "uk": {
+    "title": "Повідомлення: тимчасове вирішення проблеми зі входом та очікуване оновлення",
+    "text": "Наразі ми усуваємо технічну проблему, що впливає на завантаження профілю після входу. Випуск постійного виправлення заплановано на найближчі кілька годин.\nЩоб обійти цю проблему тим часом, виконайте такі кроки:\n1. Увійдіть, використовуючи свої стандартні облікові дані.\n2. Після того як ваш профіль з'явиться на екрані, повністю вийдіть із додатка (закрийте його у фоновому режимі / зі списку нещодавніх додатків вашого пристрою).\n3. Знову відкрийте додаток, щоб відновити звичайний доступ до вашого профілю.\nДякуємо за ваше терпіння, поки ми вирішуємо цю проблему.",
+    "buttonText": "ОК",
+    "dialogClosedText": "Закрити"
+  },
+  "sk": {
+    "title": "Oznámenie: Dočasné riešenie prihlásenia a pripravovaná aktualizácia",
+    "text": "Momentálne riešime technický problém, ktorý ovplyvňuje načítanie profilu po prihlásení. Vydanie trvalej opravy je naplánované v priebehu niekoľkých nasledujúcich hodín.\nAk chcete tento problém medzitým obísť, postupujte podľa týchto krokov:\n1. Prihláste sa pomocou svojich štandardných prihlasovacích údajov.\n2. Keď sa váš profil zobrazí na obrazovke, aplikáciu úplne ukončite (zatvorte ju z aplikácií na pozadí / nedávnych aplikácií zariadenia).\n3. Znova otvorte aplikáciu, čím obnovíte normálny prístup k svojmu profilu.\nĎakujeme za vašu trpezlivosť, kým tento problém vyriešime.",
+    "buttonText": "OK",
+    "dialogClosedText": "Zavrieť"
+  },
+  "sl": {
+    "title": "Obvestilo: Začasna rešitev za prijavo in prihajajoča posodobitev",
+    "text": "Trenutno odpravljamo tehnično težavo, ki vpliva na nalaganje profila po prijavi. Izdaja trajnega popravka je predvidena v naslednjih nekaj urah.\nDa bi to težavo medtem zaobšli, izvedite naslednje korake:\n1. Prijavite se s svojimi običajnimi poverilnicami.\n2. Ko se vaš profil prikaže na zaslonu, popolnoma zapustite aplikacijo (zaprite jo med aplikacijami v ozadju/nedavnimi aplikacijami v napravi).\n3. Ponovno odprite aplikacijo, da obnovite normalen dostop do svojega profila.\nHvala za vašo potrpežljivost, medtem ko odpravljamo to težavo.",
+    "buttonText": "V redu",
+    "dialogClosedText": "Zapri"
+  },
+  "ca": {
+    "title": "Avís: Solució alternativa temporal d'inici de sessió i propera actualització",
+    "text": "Actualment estem solucionant un problema tècnic que afecta la càrrega del perfil després d'iniciar la sessió. Està previst que es publiqui un pedaç permanent en les pròximes hores.\nPer evitar aquest problema mentrestant, seguiu aquests passos:\n1. Inicieu la sessió amb les vostres credencials habituals.\n2. Quan el vostre perfil aparegui a la pantalla, sortiu completament de l'aplicació (tanqueu-la des de les aplicacions en segon pla o recents del dispositiu).\n3. Torneu a obrir l'aplicació per restablir l'accés normal al vostre perfil.\nGràcies per la vostra paciència mentre solucionem aquest problema.",
+    "buttonText": "D'acord",
+    "dialogClosedText": "Tanca"
+  },
+  "mk": {
+    "title": "Известување: Привремено заобиколно решение за најавување и претстојно ажурирање",
+    "text": "Во моментов решаваме технички проблем што влијае на вчитувањето на профилот по најавувањето. Објавувањето на трајна закрпа е планирано во следните неколку часа.\nЗа да го заобиколите овој проблем во меѓувреме, ве молиме следете ги следниве чекори:\n1. Најавете се користејќи ги вашите стандардни акредитиви.\n2. Откако вашиот профил ќе се појави на екранот, целосно излезете од апликацијата (затворете ја од апликациите во заднина/неодамнешните апликации на вашиот уред).\n3. Повторно отворете ја апликацијата за да го вратите нормалниот пристап до вашиот профил.\nВи благодариме за трпението додека го решаваме ова.",
+    "buttonText": "Во ред",
+    "dialogClosedText": "Затвори"
+  },
+  "sq": {
+    "title": "Njoftim: Zgjidhje e përkohshme për hyrjen dhe përditësimi i ardhshëm",
+    "text": "Aktualisht po adresojmë një problem teknik që ndikon në ngarkimin e profilit pas hyrjes. Një korrigjim i përhershëm është planifikuar të publikohet brenda orëve të ardhshme.\nPër ta anashkaluar këtë problem ndërkohë, ju lutemi plotësoni hapat e mëposhtëm:\n1. Hyni duke përdorur kredencialet tuaja standarde.\n2. Pasi profili juaj të shfaqet në ekran, dilni plotësisht nga aplikacioni (mbylleni atë nga aplikacionet në sfond/të fundit të pajisjes suaj).\n3. Rihapeni aplikacionin për të rikthyer aksesin normal në profilin tuaj.\nFaleminderit për durimin tuaj ndërsa e zgjidhim këtë.",
+    "buttonText": "OK",
+    "dialogClosedText": "Mbyll"
+  },
+  "ml": {
+    "title": "അറിയിപ്പ്: താൽക്കാലിക ലോഗിൻ പരിഹാരവും വരാനിരിക്കുന്ന അപ്‌ഡേറ്റും",
+    "text": "ലോഗിൻ ചെയ്തതിനുശേഷം പ്രൊഫൈൽ ലോഡ് ചെയ്യുന്നതിനെ ബാധിക്കുന്ന ഒരു സാങ്കേതിക പ്രശ്നം ഞങ്ങൾ നിലവിൽ പരിഹരിച്ചുകൊണ്ടിരിക്കുകയാണ്. അടുത്ത ഏതാനും മണിക്കൂറുകൾക്കുള്ളിൽ ഇതിനൊരു ശാശ്വത പരിഹാരം പുറത്തിറക്കാൻ ഷെഡ്യൂൾ ചെയ്തിട്ടുണ്ട്.\nഅതുവരെ ഈ പ്രശ്നം മറികടക്കാൻ, ദയവായി താഴെ പറയുന്ന ഘട്ടങ്ങൾ പൂർത്തിയാക്കുക:\n1. നിങ്ങളുടെ സാധാരണ ലോഗിൻ വിവരങ്ങൾ ഉപയോഗിച്ച് ലോഗിൻ ചെയ്യുക.\n2. സ്ക്രീനിൽ നിങ്ങളുടെ പ്രൊഫൈൽ ദൃശ്യമായ ശേഷം, ആപ്പിൽ നിന്ന് പൂർണ്ണമായും പുറത്തുകടക്കുക (നിങ്ങളുടെ ഉപകരണത്തിന്റെ ബാക്ക്ഗ്രൗണ്ട്/റീസെന്റ് ആപ്പുകളിൽ നിന്ന് ഇത് ക്ലോസ് ചെയ്യുക).\n3. നിങ്ങളുടെ പ്രൊഫൈലിലേക്കുള്ള സാധാരണ ആക്സസ് പുനഃസ്ഥാപിക്കാൻ ആപ്പ് വീണ്ടും തുറക്കുക.\nഞങ്ങൾ ഇത് പരിഹരിക്കുന്നതുവരെ നിങ്ങളുടെ ക്ഷമയ്ക്ക് നന്ദി.",
+    "buttonText": "ശരി",
+    "dialogClosedText": "അടയ്ക്കുക"
+  },
+  "sr": {
+    "title": "Obaveštenje: Privremeno zaobilazno rešenje za prijavu i predstojeće ažuriranje",
+    "text": "Trenutno rešavamo tehnički problem koji utiče na učitavanje profila nakon prijave. Objavljivanje trajne zakrpe planirano je u narednih nekoliko sati.\nDa biste u međuvremenu zaobišli ovaj problem, pratite sledeće korake:\n1. Prijavite se koristeći svoje standardne akreditive.\n2. Nakon što se vaš profil pojavi na ekranu, potpuno izađite iz aplikacije (zatvorite je iz pozadinskih/nedavnih aplikacija na uređaju).\n3. Ponovo otvorite aplikaciju da biste vratili normalan pristup svom profilu.\nHvala vam na strpljenju dok ovo rešavamo.",
+    "buttonText": "U redu",
+    "dialogClosedText": "Zatvori"
+  },
+  "sv": {
+    "title": "Meddelande: Tillfällig lösning för inloggning och kommande uppdatering",
+    "text": "Vi åtgärdar för närvarande ett tekniskt problem som påverkar inläsningen av profiler efter inloggning. En permanent korrigering planeras att släppas inom de närmaste timmarna.\nFör att kringgå detta problem under tiden, vänligen följ dessa steg:\n1. Logga in med dina vanliga inloggningsuppgifter.\n2. När din profil visas på skärmen avslutar du appen helt (stäng den från enhetens bakgrundsappar/senaste appar).\n3. Öppna appen igen för att återställa normal åtkomst till din profil.\nTack för ditt tålamod medan vi löser detta.",
+    "buttonText": "OK",
+    "dialogClosedText": "Stäng"
+  },
+  "ko": {
+    "title": "공지: 임시 로그인 해결 방법 및 업데이트 예정 안내",
+    "text": "현재 로그인 후 프로필 로딩에 영향을 미치는 기술적 문제를 해결하고 있습니다. 몇 시간 내에 영구적인 패치가 배포될 예정입니다.\n그동안 이 문제를 우회하려면 다음 단계를 완료해 주세요:\n1. 기존 로그인 정보를 사용하여 로그인합니다.\n2. 화면에 프로필이 나타나면 앱을 완전히 종료합니다(기기의 백그라운드/최근 사용 앱에서 닫기).\n3. 앱을 다시 열어 프로필에 대한 정상적인 접근을 복구합니다.\n문제를 해결하는 동안 기다려 주셔서 감사합니다.",
+    "buttonText": "확인",
+    "dialogClosedText": "닫기"
+  },
+  "af": {
+    "title": "Kennisgewing: Tydelike aanmeldoplossing en opkomende opdatering",
+    "text": "Ons spreek tans 'n tegniese probleem aan wat profiellaai na aanmelding beïnvloed. 'n Permanente regstelling is geskeduleer vir vrystelling binne die volgende paar uur.\nOm hierdie probleem intussen te omseil, voltooi asseblief die volgende stappe:\n1. Meld aan met jou gewone aanmeldbesonderhede.\n2. Nadat jou profiel op die skerm verskyn het, verlaat die toepassing heeltemal (maak dit toe vanuit jou toestel se agtergrond-/onlangse toepassings).\n3. Maak die toepassing weer oop om normale toegang tot jou profiel te herstel.\nDankie vir jou geduld terwyl ons dit oplos.",
+    "buttonText": "OK",
+    "dialogClosedText": "Sluit"
+  },
+  "in": {
+    "title": "Pemberitahuan: Solusi Sementara Login & Pembaruan Mendatang",
+    "text": "Saat ini kami sedang menangani masalah teknis yang memengaruhi pemuatan profil setelah login. Perbaikan permanen dijadwalkan rilis dalam beberapa jam ke depan.\nUntuk mengatasi masalah ini sementara waktu, silakan ikuti langkah-langkah berikut:\n1. Masuk menggunakan kredensial standar Anda.\n2. Setelah profil Anda muncul di layar, keluar sepenuhnya dari aplikasi (tutup dari aplikasi latar belakang/terbaru di perangkat Anda).\n3. Buka kembali aplikasi untuk memulihkan akses normal ke profil Anda.\nTerima kasih atas kesabaran Anda selama kami menyelesaikan masalah ini.",
+    "buttonText": "OKE",
+    "dialogClosedText": "Tutup"
+  },
+  "ms": {
+    "title": "Notis: Penyelesaian Sementara Log Masuk & Kemas Kini Akan Datang",
+    "text": "Kami sedang menangani isu teknikal yang menjejaskan pemuatan profil selepas log masuk. Tampalan kekal dijadualkan untuk dikeluarkan dalam beberapa jam akan datang.\nUntuk memintas isu ini buat sementara waktu, sila lengkapkan langkah-langkah berikut:\n1. Log masuk menggunakan kelayakan standard anda.\n2. Selepas profil anda muncul pada skrin, keluar sepenuhnya daripada aplikasi (tutup daripada aplikasi latar belakang/terkini peranti anda).\n3. Buka semula aplikasi untuk memulihkan akses normal ke profil anda.\nTerima kasih atas kesabaran anda semasa kami menyelesaikan perkara ini.",
+    "buttonText": "OK",
+    "dialogClosedText": "Tutup"
+  },
+  "el": {
+    "title": "Ειδοποίηση: Προσωρινή λύση σύνδεσης και επερχόμενη ενημέρωση",
+    "text": "Αντιμετωπίζουμε επί του παρόντος ένα τεχνικό ζήτημα που επηρεάζει τη φόρτωση του προφίλ μετά τη σύνδεση. Μια μόνιμη επιδιόρθωση έχει προγραμματιστεί να κυκλοφορήσει μέσα στις επόμενες ώρες.\nΓια να παρακάμψετε αυτό το ζήτημα εν τω μεταξύ, ολοκληρώστε τα παρακάτω βήματα:\n1. Συνδεθείτε χρησιμοποιώντας τα συνήθη διαπιστευτήριά σας.\n2. Αφού εμφανιστεί το προφίλ σας στην οθόνη, κλείστε εντελώς την εφαρμογή (τερματίστε την από τις εφαρμογές παρασκηνίου/πρόσφατες εφαρμογές της συσκευής σας).\n3. Ανοίξτε ξανά την εφαρμογή για να επαναφέρετε την κανονική πρόσβαση στο προφίλ σας.\nΣας ευχαριστούμε για την υπομονή σας όσο επιλύουμε αυτό το ζήτημα.",
+    "buttonText": "OK",
+    "dialogClosedText": "Κλείσιμο"
+  },
+  "it": {
+    "title": "Avviso: Soluzione temporanea per l'accesso e prossimo aggiornamento",
+    "text": "Stiamo attualmente risolvendo un problema tecnico che influisce sul caricamento del profilo dopo l'accesso. Il rilascio di una correzione permanente è previsto entro le prossime ore.\nPer aggirare il problema nel frattempo, completa i seguenti passaggi:\n1. Accedi utilizzando le tue credenziali abituali.\n2. Dopo che il tuo profilo appare sullo schermo, esci completamente dall'app (chiudila dalle app in background/recenti del tuo dispositivo).\n3. Riapri l'app per ripristinare il normale accesso al tuo profilo.\nGrazie per la pazienza mentre risolviamo questo problema.",
+    "buttonText": "OK",
+    "dialogClosedText": "Chiudi"
+  },
+  "es": {
+    "title": "Aviso: Solución alternativa temporal de inicio de sesión y próxima actualización",
+    "text": "Actualmente estamos solucionando un problema técnico que afecta la carga del perfil después de iniciar sesión. El lanzamiento de un parche permanente está programado para las próximas horas.\nPara evitar este problema mientras tanto, completa los siguientes pasos:\n1. Inicia sesión con tus credenciales habituales.\n2. Después de que tu perfil aparezca en la pantalla, sal completamente de la aplicación (ciérrala desde las aplicaciones en segundo plano o recientes de tu dispositivo).\n3. Vuelve a abrir la aplicación para restablecer el acceso normal a tu perfil.\nGracias por tu paciencia mientras resolvemos esto.",
+    "buttonText": "Aceptar",
+    "dialogClosedText": "Cerrar"
+  },
+  "et": {
+    "title": "Teade: ajutine sisselogimise lahendus ja eelseisev värskendus",
+    "text": "Tegeleme praegu tehnilise probleemiga, mis mõjutab profiili laadimist pärast sisselogimist. Püsiv parandus on kavas avaldada lähitundidel.\nSelle probleemi vältimiseks tehke seni järgmist:\n1. Logige sisse oma tavapäraste sisselogimisandmetega.\n2. Kui teie profiil ilmub ekraanile, väljuge rakendusest täielikult (sulgege see seadme taustal töötavate / hiljutiste rakenduste hulgast).\n3. Avage rakendus uuesti, et taastada tavapärane juurdepääs oma profiilile.\nTäname teid kannatlikkuse eest, kuni me selle lahendame.",
+    "buttonText": "OK",
+    "dialogClosedText": "Sulge"
+  },
+  "cs": {
+    "title": "Oznámení: Dočasné náhradní řešení přihlášení a nadcházející aktualizace",
+    "text": "Momentálně řešíme technický problém, který ovlivňuje načítání profilu po přihlášení. Vydání trvalé opravy je naplánováno v průběhu několika příštích hodin.\nChcete-li tento problém mezitím obejít, proveďte následující kroky:\n1. Přihlaste se pomocí svých standardních přihlašovacích údajů.\n2. Jakmile se váš profil zobrazí na obrazovce, aplikaci úplně ukončete (zavřete ji z aplikací na pozadí / nedávných aplikací zařízení).\n3. Znovu aplikaci otevřete, čímž obnovíte běžný přístup ke svému profilu.\nDěkujeme za vaši trpělivost, než tento problém vyřešíme.",
+    "buttonText": "OK",
+    "dialogClosedText": "Zavřít"
+  },
+  "eu": {
+    "title": "Oharra: Saioa hasteko behin-behineko konponbidea eta hurrengo eguneratzea",
+    "text": "Une honetan saioa hasi ondoren profila kargatzeari eragiten dion arazo tekniko bat konpontzen ari gara. Datozen orduetan behin betiko adabaki bat argitaratzea aurreikusten da.\nBitartean arazo hau saihesteko, jarraitu urrats hauei:\n1. Hasi saioa zure ohiko kredentzialak erabiliz.\n2. Zure profila pantailan agertu ondoren, irten guztiz aplikaziotik (itxi zure gailuko atzeko planoko edo azken aplikazioetatik).\n3. Ireki berriro aplikazioa zure profilerako ohiko sarbidea berreskuratzeko.\nEskerrik asko zure pazientziagatik hau konpontzen dugun bitartean.",
+    "buttonText": "Ados",
+    "dialogClosedText": "Itxi"
+  },
+  "ar": {
+    "title": "إشعار: حل بديل مؤقت لتسجيل الدخول وتحديث قادم",
+    "text": "نعالج حالياً مشكلة تقنية تؤثر على تحميل الملف الشخصي بعد تسجيل الدخول. ومن المقرر إصدار تصحيح دائم خلال الساعات القليلة القادمة.\nلتجاوز هذه المشكلة في الوقت الحالي، يرجى إكمال الخطوات التالية:\n1. سجّل الدخول باستخدام بيانات الاعتماد المعتادة.\n2. بعد ظهور ملفك الشخصي على الشاشة، اخرج من التطبيق تماماً (أغلقه من التطبيقات التي تعمل في الخلفية أو التطبيقات الأخيرة على جهازك).\n3. أعد فتح التطبيق لاستعادة الوصول الطبيعي إلى ملفك الشخصي.\nشكراً لصبركم بينما نعمل على حل هذه المشكلة.",
+    "buttonText": "موافق",
+    "dialogClosedText": "إغلاق"
+  },
+  "vi": {
+    "title": "Thông báo: Giải pháp khắc phục tạm thời khi đăng nhập & Bản cập nhật sắp tới",
+    "text": "Chúng tôi hiện đang xử lý sự cố kỹ thuật ảnh hưởng đến việc tải hồ sơ sau khi đăng nhập. Bản vá vĩnh viễn dự kiến sẽ được phát hành trong vài giờ tới.\nĐể khắc phục tạm thời sự cố này trong thời gian chờ đợi, vui lòng thực hiện các bước sau:\n1. Đăng nhập bằng thông tin đăng nhập tiêu chuẩn của bạn.\n2. Sau khi hồ sơ của bạn xuất hiện trên màn hình, hãy thoát hoàn toàn khỏi ứng dụng (đóng ứng dụng khỏi danh sách ứng dụng chạy ngầm/gần đây trên thiết bị của bạn).\n3. Mở lại ứng dụng để khôi phục quyền truy cập bình thường vào hồ sơ của bạn.\nCảm ơn sự kiên nhẫn của bạn trong khi chúng tôi giải quyết vấn đề này.",
+    "buttonText": "OK",
+    "dialogClosedText": "Đóng"
+  },
+  "th": {
+    "title": "ประกาศ: วิธีแก้ไขปัญหาการเข้าสู่ระบบชั่วคราวและการอัปเดตที่กำลังจะมาถึง",
+    "text": "ขณะนี้เรากำลังแก้ไขปัญหาทางเทคนิคที่ส่งผลต่อการโหลดโปรไฟล์หลังจากเข้าสู่ระบบ โดยมีกำหนดการปล่อยแพตช์แก้ไขถาวรภายในไม่กี่ชั่วโมงข้างหน้า\nหากต้องการหลีกเลี่ยงปัญหานี้ในระหว่างนี้ โปรดทำตามขั้นตอนต่อไปนี้:\n1. เข้าสู่ระบบโดยใช้ข้อมูลประจำตัวตามปกติของคุณ\n2. หลังจากโปรไฟล์ของคุณปรากฏบนหน้าจอ ให้ออกจากแอปอย่างสมบูรณ์ (ปิดแอปจากแอปเบื้องหลัง/แอปล่าสุดของอุปกรณ์)\n3. เปิดแอปขึ้นมาใหม่เพื่อคืนค่าการเข้าถึงโปรไฟล์ของคุณตามปกติ\nขอขอบคุณสำหรับความอดทนของท่านในระหว่างที่เรากำลังดำเนินการแก้ไข",
+    "buttonText": "ตกลง",
+    "dialogClosedText": "ปิด"
+  },
+  "ja": {
+    "title": "お知らせ：ログイン時の一時的な回避策と今後のアップデートについて",
+    "text": "現在、ログイン後のプロフィール読み込みに影響を与える技術的な問題に対処しております。恒久的な修正パッチは数時間以内にリリースされる予定です。\nそれまでの間、この問題を回避するには以下の手順を実行してください：\n1. 通常の認証情報を使用してログインします。\n2. 画面にプロフィールが表示されたら、アプリを完全に終了します（端末のバックグラウンド／最近使用したアプリから閉じます）。\n3. アプリを再度開くと、プロフィールへの通常のアクセスが復元されます。\n問題解決まで今しばらくお待ちくださいますようお願い申し上げます。",
+    "buttonText": "OK",
+    "dialogClosedText": "閉じる"
+  },
+  "az": {
+    "title": "Bildiriş: Müvəqqəti giriş həlli və qarşıdan gələn yeniləmə",
+    "text": "Hazırda girişdən sonra profilin yüklənməsinə təsir edən texniki problemi həll edirik. Daimi düzəlişin növbəti bir neçə saat ərzində yayımlanması planlaşdırılır.\nBu müddət ərzində bu problemdən yan keçmək üçün aşağıdakı addımları yerinə yetirin:\n1. Standart giriş məlumatlarınızdan istifadə edərək daxil olun.\n2. Profiliniz ekranda göründükdən sonra tətbiqdən tamamilə çıxın (cihazınızın arxa plan / son tətbiqlər siyahısından bağlayın).\n3. Profilinizə normal girişi bərpa etmək üçün tətbiqi yenidən açın.\nBiz bu problemi həll edərkən göstərdiyiniz səbrə görə təşəkkür edirik.",
+    "buttonText": "OK",
+    "dialogClosedText": "Bağla"
+  },
+  "fa": {
+    "title": "اطلاعیه: راه‌حل موقت ورود به سیستم و به‌روزرسانی پیش رو",
+    "text": "در حال حاضر در حال رفع یک مشکل فنی هستیم که بر بارگذاری پروفایل پس از ورود به سیستم تأثیر می‌گذارد. انتشار یک اصلاحیه دائمی برای چند ساعت آینده برنامه‌ریزی شده است.\nبرای دور زدن این مشکل در این میان، لطفاً مراحل زیر را انجام دهید:\n1. با استفاده از اطلاعات ورود استاندارد خود وارد شوید.\n2. پس از نمایش پروفایل شما بر روی صفحه، به‌طور کامل از برنامه خارج شوید (آن را از برنامه‌های پس‌زمینه/اخیر دستگاه خود ببندید).\n3. برنامه را دوباره باز کنید تا دسترسی عادی به پروفایل شما بازیابی شود.\nاز شکیبایی شما تا زمان رفع این مشکل سپاسگزاریم.",
+    "buttonText": "تأیید",
+    "dialogClosedText": "بستن"
+  },
+  "pl": {
+    "title": "Uwaga: Tymczasowe obejście problemu z logowaniem i nadchodząca aktualizacja",
+    "text": "Obecnie rozwiązujemy problem techniczny wpływający na ładowanie profilu po zalogowaniu. Wydanie stałej poprawki zaplanowano w ciągu najbliższych kilku godzin.\nAby w międzyczasie obejść ten problem, wykonaj następujące kroki:\n1. Zaloguj się przy użyciu swoich standardowych danych uwierzytelniających.\n2. Gdy Twój profil pojawi się na ekranie, całkowicie zamknij aplikację (zamknij ją z poziomu aplikacji działających w tle / ostatnio używanych na urządzeniu).\n3. Otwórz ponownie aplikację, aby przywrócić normalny dostęp do swojego profilu.\nDziękujemy za cierpliwość podczas rozwiązywania tego problemu.",
+    "buttonText": "OK",
+    "dialogClosedText": "Zamknij"
+  },
+  "da": {
+    "title": "Meddelelse: Midlertidig løsning på login og kommende opdatering",
+    "text": "Vi arbejder i øjeblikket på at løse et teknisk problem, der påvirker indlæsningen af profiler efter login. En permanent rettelse er planlagt til udgivelse inden for de næste par timer.\nFor at omgå dette problem i mellemtiden bedes du gennemføre følgende trin:\n1. Log ind med dine sædvanlige loginoplysninger.\n2. Når din profil vises på skærmen, skal du afslutte appen helt (luk den fra din enheds baggrunds-/seneste apps).\n3. Åbn appen igen for at genoprette normal adgang til din profil.\nTak for din tålmodighed, mens vi løser dette.",
+    "buttonText": "OK",
+    "dialogClosedText": "Luk"
+  },
+  "ro": {
+    "title": "Notificare: Soluție temporară de conectare și actualizare viitoare",
+    "text": "În prezent remediem o problemă tehnică ce afectează încărcarea profilului după conectare. Lansarea unui patch permanent este programată în următoarele câteva ore.\nPentru a ocoli această problemă între timp, te rugăm să urmezi acești pași:\n1. Conectează-te folosind datele tale de autentificare standard.\n2. După ce profilul tău apare pe ecran, ieși complet din aplicație (închide-o din aplicațiile de fundal/recente ale dispozitivului).\n3. Redeschide aplicația pentru a restabili accesul normal la profilul tău.\nÎți mulțumim pentru răbdare în timp ce rezolvăm această situație.",
+    "buttonText": "OK",
+    "dialogClosedText": "Închide"
+  },
+  "nl": {
+    "title": "Kennisgeving: Tijdelijke oplossing voor inloggen en aanstaande update",
+    "text": "We werken momenteel aan een technisch probleem dat het laden van profielen na het inloggen beïnvloedt. Een permanente patch staat gepland voor release binnen de komende uren.\nOm dit probleem in de tussentijd te omzeilen, voltooit u de volgende stappen:\n1. Log in met uw standaard inloggegevens.\n2. Nadat uw profiel op het scherm verschijnt, sluit u de app volledig af (sluit deze vanuit de achtergrond-/recente apps van uw apparaat).\n3. Open de app opnieuw om de normale toegang tot uw profiel te herstellen.\nBedankt voor uw geduld terwijl we dit oplossen.",
+    "buttonText": "OK",
+    "dialogClosedText": "Sluiten"
+  },
+  "tr": {
+    "title": "Bildirim: Geçici Giriş Çözümü ve Yaklaşan Güncelleme",
+    "text": "Şu anda giriş yaptıktan sonra profil yüklenmesini etkileyen teknik bir sorunu gideriyoruz. Kalıcı bir yamanın önümüzdeki birkaç saat içinde yayınlanması planlanmaktadır.\nBu sırada bu sorunu aşmak için lütfen şu adımları tamamlayın:\n1. Standart kimlik bilgilerinizi kullanarak giriş yapın.\n2. Profiliniz ekranda göründükten sonra uygulamadan tamamen çıkın (cihazınızın arka plan/son uygulamalar bölümünden kapatın).\n3. Profilinize normal erişimi geri yüklemek için uygulamayı yeniden açın.\nBiz bu sorunu çözerken gösterdiğiniz sabır için teşekkür ederiz.",
+    "buttonText": "Tamam",
+    "dialogClosedText": "Kapat"
+  }
+  },
+  "imageUrl": "https://raw.githubusercontent.com/thatapps/glowtwin/refs/heads/main/yellow_login_fix_150dp.webp",
+  "buttonLink": "",
+  "highlight_search": true,
+  "primaryUrl": "https://iproyal.com/ip-lookup/",
+  "backupUrl": "https://www.iplocation.net/",
+  "listUpdateThresholdHours": "12",
+  "enableCheckLocation": false
 }
