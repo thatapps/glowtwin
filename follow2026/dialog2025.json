@@ -1,5 +1,5 @@
 {
-  "showDialogLogin": true,
+  "showDialogLogin": false,
   "showDialogMain": false,
   "dialogClosedVisible": true,
   "version_filter": {
